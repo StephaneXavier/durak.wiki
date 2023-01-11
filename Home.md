@@ -6,6 +6,7 @@ Next:
      * Front end -> each player receives 5 cards
 
 Tasks:
+- Add test configuration for React components
 - Integrate with third party API
 - Setup CI (maybe with Github Actions)
 - Deploy in production
