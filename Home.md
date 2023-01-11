@@ -1,9 +1,15 @@
 Welcome to the durak wiki!
 
-Tasks:
+Next:
+- On start game, create deck on backend
+- Create instance of Game class (back end) which has the deckID, players and each player with 5 cards
+     * Front end -> each player receives 5 cards
 
-- Allow user to come back (stretch goal)
+Tasks:
 - Integrate with third party API
 - Setup CI (maybe with Github Actions)
 - Deploy in production
+
+Stretch:
+- Allow user to come back (stretch goal)
 - Random 3 word room name generator (stretch)
