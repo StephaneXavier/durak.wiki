@@ -6,3 +6,4 @@ Tasks:
 - Integrate with third party API
 - Setup CI (maybe with Github Actions)
 - Deploy in production
+- Random 3 word room name generator (stretch)
