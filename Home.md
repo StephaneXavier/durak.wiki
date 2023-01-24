@@ -14,3 +14,7 @@ Tasks:
 Stretch:
 - Allow user to come back (stretch goal)
 - Random 3 word room name generator (stretch)
+
+
+### Resources
+- Deck API: https://deckofcardsapi.com/
