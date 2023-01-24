@@ -10,6 +10,7 @@ Tasks:
 - Integrate with third party API
 - Setup CI (maybe with Github Actions)
 - Deploy in production
+- When the player leaves after the game started. What to do?
 
 Stretch:
 - Allow user to come back (stretch goal)
