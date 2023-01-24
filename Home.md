@@ -1,9 +1,9 @@
 Welcome to the durak wiki!
 
 Next:
-- On start game, create deck on backend
-- Create instance of Game class (back end) which has the deckID, players and each player with 5 cards
-     * Front end -> each player receives 5 cards
+- Set up trump card;
+- set up order of play;
+- defend or pass functionality;
 
 Tasks:
 - Add test configuration for React components
@@ -19,3 +19,8 @@ Stretch:
 
 ### Resources
 - Deck API: https://deckofcardsapi.com/
+
+Completed on 24 Jan 2023:
+- On start game, create deck on backend
+- Create instance of Game class (back end) which has the deckID, players and each player with 5 cards
+     * Front end -> each player receives 5 cards
