@@ -16,6 +16,8 @@ Stretch:
 - Allow user to come back (stretch goal)
 - Random 3 word room name generator (stretch)
 
+Issues:
+- When players leave the game, the button to start game shows up again. The button should not show again.
 
 ### Resources
 - Deck API: https://deckofcardsapi.com/
