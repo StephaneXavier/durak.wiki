@@ -1,6 +1,8 @@
 Welcome to the durak wiki!
 
 Next:
+- display dealer 
+- display other player cards
 - set up order of play;
 - defend or pass functionality;
 
